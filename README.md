@@ -16,6 +16,7 @@
 
 ---
 
+
 ## 📌 Project Overview
 
 **DupliGuard AI** is a CRM data-quality management application concept designed to identify potential duplicate accounts, monitor account creation activities, and streamline duplicate resolution workflows.
