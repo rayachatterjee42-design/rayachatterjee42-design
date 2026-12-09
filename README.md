@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://crm-duplicate-detection.netlify.app/">
+  <a href="https://dupliguard.netlify.app/">
     🌐 **View Live Application**
   </a>
 </p>
