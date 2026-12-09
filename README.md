@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://dupliguard.netlify.app/">
-    🌐 **View Live Application**
+    🌐 View Live Application
   </a>
 </p>
 
