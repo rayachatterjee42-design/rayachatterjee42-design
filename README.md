@@ -191,7 +191,7 @@ DupliGuard AI aims to help organizations:
 
 **Explore the application:**
 
-👉 https://crm-duplicate-detection.netlify.app/
+👉 https://dupliguard.netlify.app/
 
 The application is currently available as a deployed project prototype. CRM integrations and production automation capabilities depend on the implementation and configuration of the backend services.
 
@@ -222,7 +222,7 @@ Created as an AI automation and CRM data-quality project.
 
 **Project:** DupliGuard AI  
 **Category:** AI Automation | CRM | Data Quality | Workflow Automation  
-**Live Application:** https://crm-duplicate-detection.netlify.app/
+**Live Application:** https://dupliguard.netlify.app/
 
 ---
 
