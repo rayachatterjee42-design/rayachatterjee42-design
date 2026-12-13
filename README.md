@@ -1,3 +1,76 @@
+# 🚀 Featured Project: GTM Territory Validator
+
+<p align="center">
+  <strong>AI-Assisted Go-To-Market Account & Territory Validation</strong>
+</p>
+
+<p align="center">
+  Validate. Recommend. Review. Decide.
+</p>
+
+<p align="center">
+  An intelligent platform for account segmentation, territory validation, and GTM group alignment using country-specific business benchmarks and AI-assisted recommendations.
+</p>
+
+<p align="center">
+  <a href="https://gtm-territory-validator1.vercel.app/"><strong>🌐 View Live Application</strong></a>
+  &nbsp; | &nbsp;
+  <a href="https://github.com/rayachatterjee42-design/gtm-territory-validator"><strong>📂 View Source Code</strong></a>
+</p>
+
+## 📌 Project Overview
+
+GTM Territory Validator helps organizations assess account segmentation, territory assignments, and GTM group alignment. It combines account intelligence, country-specific employee and revenue benchmarks, AI-generated recommendations, and human review.
+
+## 🎯 Key Objectives
+
+- Validate account segmentation using country-specific benchmarks.
+- Review account territory and GTM group assignments.
+- Compare current assignments with AI recommendations.
+- Provide transparent AI reasoning.
+- Maintain human control over final decisions.
+
+## ⚙️ Key Features
+
+1. **CSV Account Import:** Import account data for analysis.
+2. **AI-Powered Validation:** Generate account-level recommendations.
+3. **Country-Specific Benchmarks:** Evaluate employee count and annual revenue.
+4. **GTM Segmentation:** Review Enterprise, Mid-Market, and SMB classifications.
+5. **Territory Validation:** Compare current and recommended assignments.
+6. **Human Approval Workflow:** Approve, reject, or manually review recommendations.
+7. **Account Intelligence:** Review account details and AI rationale.
+8. **Dashboard Analytics:** Track AI recommendations separately from human decisions.
+9. **User-Scoped Data:** Keep account records associated with the respective signed-in user.
+
+## 🤖 AI-Assisted Decision Making
+
+AI provides recommendations, not final decisions. Human reviewers retain authority over approval and rejection, supporting transparent and accountable GTM management.
+
+## 🛠️ Technology
+
+- Web application
+- Supabase backend services
+- Vercel deployment
+- AI-assisted analysis
+
+## 🌐 Live Demo
+
+👉 https://gtm-territory-validator1.vercel.app/
+
+## 📂 Source Code
+
+👉 https://github.com/rayachatterjee42-design/gtm-territory-validator
+
+---
+
+# 📌 Other Featured Project: DupliGuard AI
+
+
+
+
+
+
+
 # 🚀 DupliGuard AI – Intelligent CRM Duplicate Detection System
 
 <p align="center">
